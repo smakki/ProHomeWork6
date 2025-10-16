@@ -39,5 +39,5 @@ class Program
         var controller = new GameController(logic, ui);
 
         controller.Start();
-    }
+    } 
 }
